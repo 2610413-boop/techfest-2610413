@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Register - TechNest Computer Academy</title>
+    
+    <!-- Bootstrap CSS Link -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/css/bootstrap.min.css" rel="stylesheet">
+</head>
+<body class="bg-light">
+
+    <!-- Navbar Starts -->
+    <nav class="navbar navbar-expand-lg navbar-dark bg-primary">
+        <div class="container">
+            <!-- Link back to index.html -->
+            <a class="navbar-brand fw-bold" href="index.html">TechNest</a>
+            
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#mainMenu">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            
+            <div class="collapse navbar-collapse" id="mainMenu">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item"><a class="nav-link" href="index.html">Home</a></li>
+                    <li class="nav-item"><a class="nav-link" href="index.html">Courses</a></li>
+                    <!-- 'active' class added to Register -->
+                    <li class="nav-item"><a class="nav-link active" href="#">Register</a></li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+    <!-- Navbar Ends -->
+
+    <!-- Registration Form Section Starts -->
+    <main class="container my-5" style="max-width: 640px;">
+        <h2 class="mb-4 text-center fw-bold">Student Registration</h2>
+        
+        <!-- novalidate stops default browser validation so we can use Bootstrap's -->
+        <form class="row g-3 needs-validation bg-white p-4 shadow-sm rounded" novalidate>
+            
+            <!-- Full Name -->
+            <div class="col-md-6">
+                <label for="name" class="form-label">Full name</label>
+                <input type="text" class="form-control" id="name" required>
+                <div class="invalid-feedback">Please enter your name.</div>
+            </div>
+
+            <!-- Email -->
+            <div class="col-md-6">
+                <label for="email" class="form-label">Email</label>
+                <input type="email" class="form-control" id="email" required>
+                <div class="invalid-feedback">Please enter a valid email.</div>
+            </div>
+
+            <!-- Course Select -->
+            <div class="col-12">
+                <label for="course" class="form-label">Course</label>
+                <select class="form-select" id="course" required>
+                    <option value="">Choose...</option>
+                    <option>Web Design</option>
+                    <option>Digital Security</option>
+                    <option>Office Skills</option>
+                </select>
+                <div class="invalid-feedback">Please choose a course.</div>
+            </div>
+
+            <!-- Checkbox -->
+            <div class="col-12 form-check ms-2 mt-4">
+                <input class="form-check-input" type="checkbox" id="agree" required>
+                <label class="form-check-label" for="agree">I agree to the rules</label>
+                <div class="invalid-feedback">You must agree before submitting.</div>
+            </div>
+
+            <!-- Submit Button -->
+            <div class="col-12 mt-4">
+                <button class="btn btn-primary w-100 py-2" type="submit">Register</button>
+            </div>
+            
+        </form>
+    </main>
+    <!-- Registration Form Section Ends -->
+
+    <!-- Footer Starts -->
+    <footer class="bg-dark text-white text-center py-3 mt-5">
+        <p class="mb-0">&copy; 2026 TechNest Computer Academy.</p>
+    </footer>
+    <!-- Footer Ends -->
+
+    <!-- Bootstrap JS Link -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/js/bootstrap.bundle.min.js"></script>
+    
+    <!-- Custom Validation Script -->
+    <script>
+        // This function checks form validity and adds Bootstrap's 'was-validated' class
+        document.querySelector("form").addEventListener("submit", function (e) {
+            if (!this.checkValidity()) {
+                e.preventDefault(); // Stops submission if empty
+                e.stopPropagation();
+            }
+            this.classList.add("was-validated");
+        });
+    </script>
+</body>
+</html>

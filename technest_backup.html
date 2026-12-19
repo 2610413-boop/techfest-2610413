@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>TechNest Computer Academy</title>
+    
+    <!-- Bootstrap CSS Link -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/css/bootstrap.min.css" rel="stylesheet">
+</head>
+<body class="bg-light">
+
+    <!-- Navbar Starts -->
+    <nav class="navbar navbar-expand-lg navbar-dark bg-primary">
+        <div class="container">
+            <!-- Logo click se wapas main page par aayega -->
+            <a class="navbar-brand fw-bold" href="index.html">TechNest</a>
+            
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#mainMenu">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            
+            <div class="collapse navbar-collapse" id="mainMenu">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item"><a class="nav-link active" href="index.html">Home</a></li>
+                    <!-- Courses link ko #courses par point kiya hai -->
+                    <li class="nav-item"><a class="nav-link" href="#courses">Courses</a></li>
+                    <!-- Register link ko register.html par point kiya hai -->
+                    <li class="nav-item"><a class="nav-link" href="register.html">Register</a></li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+    <!-- Navbar Ends -->
+
+    <!-- Hero Section Starts -->
+    <header class="bg-white py-5 text-center border-bottom">
+        <div class="container py-4">
+            <h1 class="display-4 fw-bold text-primary">Learn. Build. Grow.</h1>
+            <p class="lead mt-3 mb-4">Practical computer courses at TechNest.</p>
+            
+            <!-- Register Now button ab register.html par jayega -->
+            <a href="register.html" class="btn btn-warning btn-lg me-2">Register Now</a>
+            <!-- See Courses button ab courses section par scroll karega -->
+            <a href="#courses" class="btn btn-outline-primary btn-lg">See Courses</a>
+        </div>
+    </header>
+    <!-- Hero Section Ends -->
+
+    <!-- Courses Section Starts -->
+    <!-- Maine yahan id="courses" add ki hai taake See Courses button yahan aaye -->
+    <section id="courses" class="container my-5">
+        <h2 class="text-center mb-4 fw-bold">Our Courses</h2>
+        
+        <div class="row g-4">
+            <!-- Card 1: Web Design -->
+            <div class="col-12 col-md-6 col-lg-4">
+                <div class="card shadow-sm h-100">
+                    <div class="card-body">
+                        <h5 class="card-title fw-bold">Web Design</h5>
+                        <p class="card-text text-muted">HTML, CSS and Bootstrap.</p>
+                        <span class="badge bg-success">Rs. 3,000 / month</span>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Card 2: Digital Security -->
+            <div class="col-12 col-md-6 col-lg-4">
+                <div class="card shadow-sm h-100">
+                    <div class="card-body">
+                        <h5 class="card-title fw-bold">Digital Security</h5>
+                        <p class="card-text text-muted">Protect accounts and data.</p>
+                        <span class="badge bg-success">Rs. 2,000 / month</span>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Card 3: Office Skills -->
+            <div class="col-12 col-md-6 col-lg-4">
+                <div class="card shadow-sm h-100">
+                    <div class="card-body">
+                        <h5 class="card-title fw-bold">Office Skills</h5>
+                        <p class="card-text text-muted">Word, PowerPoint, Excel.</p>
+                        <span class="badge bg-success">Rs. 2,500 / month</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    <!-- Courses Section Ends -->
+
+    <!-- Fee Table and Alert Section Starts -->
+    <section class="container mb-5">
+        
+        <!-- Responsive Table wrapper -->
+        <div class="table-responsive">
+            <table class="table table-striped table-hover align-middle">
+                <thead class="table-dark">
+                    <tr>
+                        <th>Course</th>
+                        <th>Duration</th>
+                        <th class="text-end">Fee (Rs.)</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td>Web Design</td>
+                        <td>3 months</td>
+                        <td class="text-end">3,000</td>
+                    </tr>
+                    <tr>
+                        <td>Digital Security</td>
+                        <td>3 months</td>
+                        <td class="text-end">2,000</td>
+                    </tr>
+                    <tr>
+                        <td>Office Skills</td>
+                        <td>2 months</td>
+                        <td class="text-end">2,500</td>
+                    </tr>
+                </tbody>
+            </table>
+        </div>
+
+        <!-- Info Alert -->
+        <div class="alert alert-info mt-4 shadow-sm">
+            <strong>Early registration:</strong> Get <strong>10% off</strong> until 31 December.
+        </div>
+
+    </section>
+    <!-- Fee Table and Alert Section Ends -->
+
+    <!-- Footer Starts -->
+    <footer class="bg-dark text-white text-center py-3 mt-5">
+        <p class="mb-0">&copy; 2026 TechNest Computer Academy. All rights reserved.</p>
+    </footer>
+    <!-- Footer Ends -->
+
+    <!-- Bootstrap JS Link -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
